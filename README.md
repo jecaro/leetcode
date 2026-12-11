@@ -4,5 +4,5 @@
 
 My solutions to [LeetCode](https://leetcode.com) problems.
 
-[status-png]: https://github.com/jecaro/leetcode/workflows/CI/badge.svg
-[status]: https://github.com/jecaro/leetcode/actions
+[status-png]: https://github.com/jecaro/leetcode/actions/workflows/nix-build.yml/badge.svg
+[status]: https://github.com/jecaro/leetcode/actions/workflows/nix-build.yml
